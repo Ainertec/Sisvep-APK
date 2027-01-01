@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#344A4F" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SISVEP" />
+    <link rel="apple-touch-icon" href="logo192.png" />
+    <title>SISVEP — sem conexão</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.9rem;
+        padding: calc(1.5rem + env(safe-area-inset-top)) 1.5rem
+          calc(1.5rem + env(safe-area-inset-bottom));
+        font-family: Inter, Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        text-align: center;
+        color: #344A4F;
+        background: #f4f6f8;
+      }
+      .mark {
+        box-sizing: border-box;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+        padding: 6px;
+        border: 1px solid #e4e7ec;
+        border-radius: 10px;
+        background: #ffffff;
+        box-shadow: 0 8px 24px rgba(16, 24, 40, 0.12);
+        overflow: hidden;
+      }
+      .mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+      h1 { margin: 0; font-size: 1.1rem; letter-spacing: 0.04em; }
+      p { max-width: 34ch; margin: 0; font-size: 0.88rem; line-height: 1.5; color: #475467; }
+      button {
+        margin-top: 0.4rem;
+        height: 42px;
+        padding: 0 1.4rem;
+        border: 0;
+        border-radius: 10px;
+        font: inherit;
+        font-weight: 600;
+        color: #fff;
+        background: linear-gradient(135deg, #0275db, #0a5fb0);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <span class="mark" aria-hidden="true"><img src="assets/logo.png" alt="" /></span>
+    <h1>SISVEP</h1>
+    <p>
+      O aplicativo ainda não foi baixado neste dispositivo. Conecte-se à rede
+      local para carregar a interface — depois disso, o SISVEP abre mesmo sem
+      internet.
+    </p>
+    <button type="button" onclick="window.location.reload()">Tentar novamente</button>
+    <script>
+      window.addEventListener('online', function () {
+        window.location.reload();
+      });
+    </script>
+  </body>
+</html>

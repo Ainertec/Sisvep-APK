@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.js": "/Sisvep-APK/static/js/main.c31b9bb6.chunk.js",
+    "main.js.map": "/Sisvep-APK/static/js/main.c31b9bb6.chunk.js.map",
+    "runtime-main.js": "/Sisvep-APK/static/js/runtime-main.13dff410.js",
+    "runtime-main.js.map": "/Sisvep-APK/static/js/runtime-main.13dff410.js.map",
+    "static/js/2.1db0143a.chunk.js": "/Sisvep-APK/static/js/2.1db0143a.chunk.js",
+    "static/js/2.1db0143a.chunk.js.map": "/Sisvep-APK/static/js/2.1db0143a.chunk.js.map",
+    "index.html": "/Sisvep-APK/index.html",
+    "service-worker.js": "/Sisvep-APK/service-worker.js",
+    "service-worker.js.map": "/Sisvep-APK/service-worker.js.map",
+    "static/js/2.1db0143a.chunk.js.LICENSE.txt": "/Sisvep-APK/static/js/2.1db0143a.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.13dff410.js",
+    "static/js/2.1db0143a.chunk.js",
+    "static/js/main.c31b9bb6.chunk.js"
+  ]
+}
